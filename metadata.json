@@ -1,0 +1,6 @@
+{
+  "name": "CONNECTA",
+  "description": "Connect. Communicate. Collaborate. A calm, modern personal messaging application prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
